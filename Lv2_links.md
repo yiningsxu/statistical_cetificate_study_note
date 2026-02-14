@@ -1,0 +1,5 @@
+#### [公式](https://www.toukei-kentei.jp/grade/grade2/)
+#### [出題範囲](https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf)
+#### [統計学の時間](https://bellcurve.jp/statistics/course/)
+#### [統計検定２級チートシートbyとけたろう](https://toketarou.com/cheatsheet/)
+#### [とけたろうYTBチャンネル](https://www.youtube.com/@toketarou/videos)
